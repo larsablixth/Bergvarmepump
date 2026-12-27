@@ -4,7 +4,7 @@ En egenbyggd inverterstyrd bergvärmepump på cirka 8 kW (köldbärare/vatten) f
 
 **Läge i december 2026:** konstruktion, beräkningar, elplan och ett första styrprogram. Inget är köpt eller byggt. Alla siffror är beräknade, inte uppmätta. Styrprogrammet är **inte provat på riktig hårdvara**.
 
-Projektet delas för att få synpunkter. Kritik och förslag är välkomna, gärna som issue.
+Projektet delas för att få synpunkter. Kritik och förslag är välkomna, gärna som issue. En sammanfattning på fem sidor finns som [PDF](projektbeskrivning.pdf).
 
 > **Varning.** R290 är propan, ett brännbart köldmedium (klass A3). Det här är ett privat egenbygge och ingen färdig eller godkänd konstruktion. Den som bygger något liknande gör det på eget ansvar och måste själv ta reda på vilka regler, certifikat och behörigheter som gäller.
 

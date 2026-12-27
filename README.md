@@ -55,7 +55,7 @@ Dimensioneringen skrevs först och en del har ändrats sedan dess. Där den skil
 - Oljeboost: efter drift under 35 rps, kör 55–75 rps i 2–3 min ungefär var 1–2 h. Kortaste gångtid 15 min, kortaste stopptid 10 min.
 - Överhettningen sköts av SEC611. En ESP32 på DIN-skena (NORVI IIOT AE01-R) med ESPHome sköter värmekurva, gradminuter, kompressorvarvtal, ventiler, fläkt och larm, och syns i Home Assistant men går på egen hand utan den.
 
-**Borrhål och utedel**: borrhålet har för lite effekt under kalla veckor (köldbärare in mot −3,5 till −4 °C efter en vecka med nästan oavbruten drift), men berget återhämtar sig varje sommar. Utedelen från en gammal luftvärmepump förvärmer därför köldbäraren när det är milt ute, främst höst och vår. Då sparas borrhålets värme till de kalla veckorna, när den behövs bäst. Den sitter på det kalla benet, med en förbikopplingsventil (används när luften är minst 3 K varmare än köldbäraren); under de kalla veckorna är den förbikopplad.
+**Borrhål och utedel**: borrhålet har för lite effekt under kalla veckor (köldbärare in mot −3,5 till −4 °C efter en vecka med nästan oavbruten drift), men berget återhämtar sig varje sommar. Utedelen från en gammal luftvärmepump förvärmer därför köldbäraren när det är milt ute, främst höst och vår. Då sparas borrhålets värme till de kalla veckorna, när den behövs bäst. Den sitter på det kalla benet, med en förbikopplingsventil (används när luften är minst 3 K varmare än köldbäraren); under de kalla veckorna är den förbikopplad. Den hjälper också när poolen värms upp i början av säsongen, då det behövs mycket värme.
 
 ## Moduler
 
@@ -101,6 +101,7 @@ Beräknat cirka **96 000 kr ± 6 000 kr** inklusive moms, utan verktyg och utan 
 - Motordata för kompressorn till omriktaren (mot-EMK, Ld, Lq) och högsta provtryck på sugsidan.
 - Artikelnummer för täta, R290-godkända HP- och LP-pressostater.
 - Utedelens fabrikat och modell (avgör batteriets UA-värde, gissat 300–600 W/K).
+- Hur mycket det hjälper de kalla veckorna att avlasta borrhålet på hösten. Loggdata tyder på att uttaget månaderna före en köldknäpp bara ändrar köldbärartemperaturen med under 0,1 °C.
 - Vad som gäller för certifikat för propanhantering i en egen anläggning hemma.
 
 ## Om materialet

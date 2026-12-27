@@ -102,7 +102,6 @@ Beräknat cirka **96 000 kr ± 6 000 kr** inklusive moms, utan verktyg och utan 
 - Artikelnummer för täta, R290-godkända HP- och LP-pressostater.
 - Utedelens fabrikat och modell (avgör batteriets UA-värde, gissat 300–600 W/K).
 - Hur mycket det hjälper de kalla veckorna att avlasta borrhålet på hösten. Loggdata tyder på att uttaget månaderna före en köldknäpp bara ändrar köldbärartemperaturen med under 0,1 °C.
-- Vad som gäller för certifikat för propanhantering i en egen anläggning hemma.
 
 ## Om materialet
 

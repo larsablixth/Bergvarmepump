@@ -48,9 +48,8 @@ Här är det viktigaste i korthet.
 6. **Fyllningen 210–430 g:** låter det rimligt med två mikroplatte-VVX och kort vätskeledning? Var brukar sådana här kretsar hamna?
 7. **Varmvatten via ackumulatortank:** laddning upp till cirka 57 °C med sänkt varvtal på slutet, för att hålla hetgasen under 120 °C. Hur gör ni, och hur kopplar ni tanken (topp och mitt)?
 8. **Utedel som förvärmare för köldbäraren:** har någon gjort det med en gammal luftvärmepumps utedel? Vad finns att tänka på?
-9. **Certifikat:** vad gäller för den som fyller propan i sin egen värmepump hemma, enligt de nya EU-reglerna?
-10. **Spara borrhålet till de kalla veckorna:** mina loggdata tyder på att hur mycket värme som tagits ur borrhålet månaderna före en köldknäpp bara ändrar köldbärartemperaturen med under 0,1 °C. Det som begränsar verkar vara hur snabbt hålet ger värme under en kall vecka, inte hur mycket som finns kvar. Har ni mätt något liknande på era borrhål? Gör det någon skillnad att avlasta borrhålet på hösten?
-11. **Inköp:** var köper en privatperson R290 i kylkvalitet och Danfoss mikroplatte-VVX i Sverige?
+9. **Spara borrhålet till de kalla veckorna:** mina loggdata tyder på att hur mycket värme som tagits ur borrhålet månaderna före en köldknäpp bara ändrar köldbärartemperaturen med under 0,1 °C. Det som begränsar verkar vara hur snabbt hålet ger värme under en kall vecka, inte hur mycket som finns kvar. Har ni mätt något liknande på era borrhål? Gör det någon skillnad att avlasta borrhålet på hösten?
+10. **Inköp:** var köper en privatperson R290 i kylkvalitet och Danfoss mikroplatte-VVX i Sverige?
 
 Elscheman, beräkningar och styrprogram finns i repot ovan. 3D-modellen (STEP) delar jag gärna med den som vill titta närmare. Synpunkter tar jag gärna här i tråden eller som issue på GitHub.
 

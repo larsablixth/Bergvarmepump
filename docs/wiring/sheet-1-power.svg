@@ -1,0 +1,523 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 1200" width="1700" height="1200" font-family="DejaVu Sans, Arial, Helvetica, sans-serif">
+<rect width="1700" height="1200" fill="white"/>
+<text x="30" y="92" font-size="13" text-anchor="start" fill="#111111" font-weight="normal">Husets elcentral: säkring 3×16 A gG / C</text>
+<text x="30" y="110" font-size="12" text-anchor="start" fill="#a00" font-weight="normal">(ej bakom gemensam jordfelsbrytare typ A)</text>
+<line x1="60" y1="120" x2="60" y2="210" stroke="#8B4513" stroke-width="2"/>
+<line x1="80" y1="120" x2="80" y2="210" stroke="#111111" stroke-width="2"/>
+<line x1="100" y1="120" x2="100" y2="210" stroke="#808080" stroke-width="2"/>
+<line x1="120" y1="120" x2="120" y2="210" stroke="#1f5fbf" stroke-width="2"/>
+<rect x="27" y="219" width="30.18" height="18" fill="white"/>
+<text x="30" y="232" font-size="13" text-anchor="start" fill="#111111" font-weight="bold">W01</text>
+<rect x="27" y="239" width="55.28" height="16" fill="white"/>
+<text x="30" y="250" font-size="11" text-anchor="start" fill="#111111" font-weight="normal">5G2.5+PE</text>
+<line x1="60" y1="245" x2="60" y2="290" stroke="#8B4513" stroke-width="2"/>
+<line x1="60" y1="290" x2="60" y2="308.0" stroke="#8B4513" stroke-width="2"/>
+<line x1="60" y1="332.0" x2="60" y2="350" stroke="#8B4513" stroke-width="2"/>
+<line x1="60" y1="308.0" x2="73.2" y2="330.0" stroke="#8B4513" stroke-width="2"/>
+<line x1="80" y1="245" x2="80" y2="290" stroke="#111111" stroke-width="2"/>
+<line x1="80" y1="290" x2="80" y2="308.0" stroke="#111111" stroke-width="2"/>
+<line x1="80" y1="332.0" x2="80" y2="350" stroke="#111111" stroke-width="2"/>
+<line x1="80" y1="308.0" x2="93.2" y2="330.0" stroke="#111111" stroke-width="2"/>
+<line x1="100" y1="245" x2="100" y2="290" stroke="#808080" stroke-width="2"/>
+<line x1="100" y1="290" x2="100" y2="308.0" stroke="#808080" stroke-width="2"/>
+<line x1="100" y1="332.0" x2="100" y2="350" stroke="#808080" stroke-width="2"/>
+<line x1="100" y1="308.0" x2="113.2" y2="330.0" stroke="#808080" stroke-width="2"/>
+<line x1="120" y1="245" x2="120" y2="290" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="120" y1="290" x2="120" y2="308.0" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="120" y1="332.0" x2="120" y2="350" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="120" y1="308.0" x2="133.2" y2="330.0" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="56" y1="320" x2="134" y2="320" stroke="#777" stroke-width="1.5" stroke-dasharray="5,4"/>
+<rect x="27" y="458" width="184.56" height="17" fill="white"/>
+<text x="30" y="470" font-size="12" text-anchor="start" fill="#111111" font-weight="bold">Q0 huvudbrytare 4p 25 A,</text>
+<rect x="27" y="475" width="120.24000000000001" height="17" fill="white"/>
+<text x="30" y="487" font-size="12" text-anchor="start" fill="#111111" font-weight="normal">dörrvred, låsbart</text>
+<polyline points="60,350 60,370 190,370 190,110 230,110" fill="none" stroke="#8B4513" stroke-width="2"/>
+<polyline points="80,350 80,382 200,382 200,128 230,128" fill="none" stroke="#111111" stroke-width="2"/>
+<polyline points="100,350 100,394 210,394 210,146 230,146" fill="none" stroke="#808080" stroke-width="2"/>
+<polyline points="120,350 120,406 220,406 220,164 230,164" fill="none" stroke="#1f5fbf" stroke-width="2"/>
+<polyline points="140,120 140,420 175,420 175,182 230,182" fill="none" stroke="#2e9e3a" stroke-width="2" stroke-dasharray="8,4"/>
+<line x1="230" y1="110" x2="1660" y2="110" stroke="#8B4513" stroke-width="3"/>
+<text x="1666" y="115" font-size="12" text-anchor="start" fill="#8B4513" font-weight="bold">L1</text>
+<line x1="230" y1="128" x2="1660" y2="128" stroke="#111111" stroke-width="3"/>
+<text x="1666" y="133" font-size="12" text-anchor="start" fill="#111111" font-weight="bold">L2</text>
+<line x1="230" y1="146" x2="1660" y2="146" stroke="#808080" stroke-width="3"/>
+<text x="1666" y="151" font-size="12" text-anchor="start" fill="#808080" font-weight="bold">L3</text>
+<line x1="230" y1="164" x2="1660" y2="164" stroke="#1f5fbf" stroke-width="3"/>
+<text x="1666" y="169" font-size="12" text-anchor="start" fill="#1f5fbf" font-weight="bold">N</text>
+<line x1="230" y1="182" x2="1660" y2="182" stroke="#2e9e3a" stroke-width="2" stroke-dasharray="8,4"/>
+<text x="1666" y="187" font-size="12" text-anchor="start" fill="#2e9e3a" font-weight="bold">PE</text>
+<rect x="377" y="207" width="192.0" height="20" fill="white"/>
+<text x="380" y="222" font-size="15" text-anchor="start" fill="#111111" font-weight="bold">Grupp 1 · kompressor</text>
+<circle cx="300" cy="110" r="4" fill="#222222"/>
+<line x1="300" y1="110" x2="300" y2="240" stroke="#8B4513" stroke-width="2"/>
+<line x1="300" y1="240" x2="300" y2="258.0" stroke="#8B4513" stroke-width="2"/>
+<line x1="300" y1="282.0" x2="300" y2="300" stroke="#8B4513" stroke-width="2"/>
+<line x1="300" y1="258.0" x2="313.2" y2="280.0" stroke="#8B4513" stroke-width="2"/>
+<line x1="295" y1="253.0" x2="305" y2="263.0" stroke="#8B4513" stroke-width="1.5"/>
+<line x1="295" y1="263.0" x2="305" y2="253.0" stroke="#8B4513" stroke-width="1.5"/>
+<circle cx="330" cy="128" r="4" fill="#222222"/>
+<line x1="330" y1="128" x2="330" y2="240" stroke="#111111" stroke-width="2"/>
+<line x1="330" y1="240" x2="330" y2="258.0" stroke="#111111" stroke-width="2"/>
+<line x1="330" y1="282.0" x2="330" y2="300" stroke="#111111" stroke-width="2"/>
+<line x1="330" y1="258.0" x2="343.2" y2="280.0" stroke="#111111" stroke-width="2"/>
+<line x1="325" y1="253.0" x2="335" y2="263.0" stroke="#111111" stroke-width="1.5"/>
+<line x1="325" y1="263.0" x2="335" y2="253.0" stroke="#111111" stroke-width="1.5"/>
+<circle cx="360" cy="146" r="4" fill="#222222"/>
+<line x1="360" y1="146" x2="360" y2="240" stroke="#808080" stroke-width="2"/>
+<line x1="360" y1="240" x2="360" y2="258.0" stroke="#808080" stroke-width="2"/>
+<line x1="360" y1="282.0" x2="360" y2="300" stroke="#808080" stroke-width="2"/>
+<line x1="360" y1="258.0" x2="373.2" y2="280.0" stroke="#808080" stroke-width="2"/>
+<line x1="355" y1="253.0" x2="365" y2="263.0" stroke="#808080" stroke-width="1.5"/>
+<line x1="355" y1="263.0" x2="365" y2="253.0" stroke="#808080" stroke-width="1.5"/>
+<line x1="296" y1="258" x2="374" y2="258" stroke="#777" stroke-width="1.5" stroke-dasharray="5,4"/>
+<rect x="372" y="252" width="159.14" height="18" fill="white"/>
+<text x="375" y="265" font-size="13" text-anchor="start" fill="#111111" font-weight="bold">F1  dvärgbr. C16 3p</text>
+<rect x="372" y="270" width="200.88000000000002" height="17" fill="white"/>
+<text x="375" y="282" font-size="12" text-anchor="start" fill="#111111" font-weight="normal">ej jordfelsbrytare (se noter)</text>
+<line x1="300" y1="300" x2="300" y2="330" stroke="#8B4513" stroke-width="2"/>
+<line x1="330" y1="300" x2="330" y2="330" stroke="#111111" stroke-width="2"/>
+<line x1="360" y1="300" x2="360" y2="330" stroke="#808080" stroke-width="2"/>
+<rect x="280" y="330" width="100" height="46" rx="0" fill="none" stroke="#555555" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="330" y="350" font-size="11" text-anchor="middle" fill="#111111" font-weight="normal">P1 energimätare</text>
+<text x="330" y="366" font-size="11" text-anchor="middle" fill="#111111" font-weight="normal">SDM630 (tillval)</text>
+<line x1="300" y1="376" x2="300" y2="410" stroke="#8B4513" stroke-width="2"/>
+<line x1="300" y1="410" x2="300" y2="428.0" stroke="#8B4513" stroke-width="2"/>
+<line x1="300" y1="452.0" x2="300" y2="470" stroke="#8B4513" stroke-width="2"/>
+<line x1="300" y1="428.0" x2="313.2" y2="450.0" stroke="#8B4513" stroke-width="2"/>
+<line x1="330" y1="376" x2="330" y2="410" stroke="#111111" stroke-width="2"/>
+<line x1="330" y1="410" x2="330" y2="428.0" stroke="#111111" stroke-width="2"/>
+<line x1="330" y1="452.0" x2="330" y2="470" stroke="#111111" stroke-width="2"/>
+<line x1="330" y1="428.0" x2="343.2" y2="450.0" stroke="#111111" stroke-width="2"/>
+<line x1="360" y1="376" x2="360" y2="410" stroke="#808080" stroke-width="2"/>
+<line x1="360" y1="410" x2="360" y2="428.0" stroke="#808080" stroke-width="2"/>
+<line x1="360" y1="452.0" x2="360" y2="470" stroke="#808080" stroke-width="2"/>
+<line x1="360" y1="428.0" x2="373.2" y2="450.0" stroke="#808080" stroke-width="2"/>
+<line x1="296" y1="430" x2="374" y2="430" stroke="#777" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="375" y="438" font-size="13" text-anchor="start" fill="#111111" font-weight="bold">K1  huvudkontaktor</text>
+<text x="375" y="455" font-size="12" text-anchor="start" fill="#111111" font-weight="normal">AF09 · spole på blad 2</text>
+<line x1="300" y1="470" x2="300" y2="520" stroke="#8B4513" stroke-width="2"/>
+<line x1="330" y1="470" x2="330" y2="520" stroke="#111111" stroke-width="2"/>
+<line x1="360" y1="470" x2="360" y2="520" stroke="#808080" stroke-width="2"/>
+<rect x="270" y="520" width="130" height="120" rx="0" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="335" y="565" font-size="14" text-anchor="middle" fill="#111111" font-weight="bold">U1 Coolvert</text>
+<text x="335" y="583" font-size="11" text-anchor="middle" fill="#111111" font-weight="normal">CV-2-4-0140-3-F-H-E</text>
+<text x="335" y="600" font-size="11" text-anchor="middle" fill="#111111" font-weight="normal">styrplintar</text>
+<text x="335" y="615" font-size="11" text-anchor="middle" fill="#111111" font-weight="normal">på blad 2 och 4</text>
+<circle cx="300" cy="520" r="5" fill="white" stroke="#333" stroke-width="1.5"/>
+<circle cx="330" cy="520" r="5" fill="white" stroke="#333" stroke-width="1.5"/>
+<circle cx="360" cy="520" r="5" fill="white" stroke="#333" stroke-width="1.5"/>
+<text x="300" y="536" font-size="10" text-anchor="middle" fill="#111111" font-weight="normal">L1</text>
+<text x="330" y="536" font-size="10" text-anchor="middle" fill="#111111" font-weight="normal">L2</text>
+<text x="360" y="536" font-size="10" text-anchor="middle" fill="#111111" font-weight="normal">L3</text>
+<circle cx="300" cy="640" r="5" fill="white" stroke="#333" stroke-width="1.5"/>
+<text x="300" y="632" font-size="10" text-anchor="middle" fill="#111111" font-weight="normal">U</text>
+<line x1="300" y1="645" x2="300" y2="720" stroke="#333" stroke-width="2"/>
+<circle cx="330" cy="640" r="5" fill="white" stroke="#333" stroke-width="1.5"/>
+<text x="330" y="632" font-size="10" text-anchor="middle" fill="#111111" font-weight="normal">V</text>
+<line x1="330" y1="645" x2="330" y2="720" stroke="#333" stroke-width="2"/>
+<circle cx="360" cy="640" r="5" fill="white" stroke="#333" stroke-width="1.5"/>
+<text x="360" y="632" font-size="10" text-anchor="middle" fill="#111111" font-weight="normal">W</text>
+<line x1="360" y1="645" x2="360" y2="720" stroke="#333" stroke-width="2"/>
+<rect x="342.4" y="677" width="175.2" height="20" rx="4" fill="white" stroke="#333" stroke-width="1.5"/>
+<text x="430.0" y="690" font-size="13" text-anchor="middle" fill="#333" font-weight="normal">W02 skärmad 4G1.5, 4 m</text>
+<circle cx="330" cy="765" r="26" fill="white" stroke="#222222" stroke-width="2"/>
+<text x="330" y="767" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">M1</text>
+<text x="330" y="783" font-size="11" text-anchor="middle" fill="#111111" font-weight="normal">3~ kompressor</text>
+<line x1="300" y1="720" x2="315.0" y2="740" stroke="#333" stroke-width="2"/>
+<line x1="330" y1="720" x2="330.0" y2="740" stroke="#333" stroke-width="2"/>
+<line x1="360" y1="720" x2="345.0" y2="740" stroke="#333" stroke-width="2"/>
+<text x="380" y="790" font-size="12" text-anchor="start" fill="#111111" font-weight="normal">APB42, kopplingslåda stängd</text>
+<polyline points="250,182 250,700 300,700" fill="none" stroke="#2e9e3a" stroke-width="2" stroke-dasharray="6,4"/>
+<circle cx="250" cy="182" r="4" fill="#222222"/>
+<rect x="157" y="729" width="98.4" height="16" fill="white"/>
+<text x="160" y="740" font-size="11" text-anchor="start" fill="#2e9e3a" font-weight="normal">PE + skärm 360°</text>
+<rect x="622" y="207" width="257.1" height="20" fill="white"/>
+<text x="625" y="222" font-size="15" text-anchor="start" fill="#111111" font-weight="bold">Grupp 2 · elpatron 3 × 2 kW</text>
+<circle cx="520" cy="110" r="4" fill="#222222"/>
+<line x1="520" y1="110" x2="520" y2="240" stroke="#8B4513" stroke-width="2"/>
+<line x1="520" y1="240" x2="520" y2="258.0" stroke="#8B4513" stroke-width="2"/>
+<line x1="520" y1="282.0" x2="520" y2="300" stroke="#8B4513" stroke-width="2"/>
+<line x1="520" y1="258.0" x2="533.2" y2="280.0" stroke="#8B4513" stroke-width="2"/>
+<circle cx="550" cy="128" r="4" fill="#222222"/>
+<line x1="550" y1="128" x2="550" y2="240" stroke="#111111" stroke-width="2"/>
+<line x1="550" y1="240" x2="550" y2="258.0" stroke="#111111" stroke-width="2"/>
+<line x1="550" y1="282.0" x2="550" y2="300" stroke="#111111" stroke-width="2"/>
+<line x1="550" y1="258.0" x2="563.2" y2="280.0" stroke="#111111" stroke-width="2"/>
+<circle cx="580" cy="146" r="4" fill="#222222"/>
+<line x1="580" y1="146" x2="580" y2="240" stroke="#808080" stroke-width="2"/>
+<line x1="580" y1="240" x2="580" y2="258.0" stroke="#808080" stroke-width="2"/>
+<line x1="580" y1="282.0" x2="580" y2="300" stroke="#808080" stroke-width="2"/>
+<line x1="580" y1="258.0" x2="593.2" y2="280.0" stroke="#808080" stroke-width="2"/>
+<circle cx="610" cy="164" r="4" fill="#222222"/>
+<line x1="610" y1="164" x2="610" y2="240" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="610" y1="240" x2="610" y2="258.0" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="610" y1="282.0" x2="610" y2="300" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="610" y1="258.0" x2="623.2" y2="280.0" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="516" y1="258" x2="624" y2="258" stroke="#777" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="625" y="262" font-size="13" text-anchor="start" fill="#111111" font-weight="bold">Q2  jordfelsbrytare typ A 30 mA 4p</text>
+<line x1="520" y1="300" x2="520" y2="320" stroke="#8B4513" stroke-width="2"/>
+<line x1="550" y1="300" x2="550" y2="320" stroke="#111111" stroke-width="2"/>
+<line x1="580" y1="300" x2="580" y2="320" stroke="#808080" stroke-width="2"/>
+<line x1="610" y1="300" x2="610" y2="320" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="520" y1="320" x2="520" y2="338.0" stroke="#8B4513" stroke-width="2"/>
+<line x1="520" y1="362.0" x2="520" y2="380" stroke="#8B4513" stroke-width="2"/>
+<line x1="520" y1="338.0" x2="533.2" y2="360.0" stroke="#8B4513" stroke-width="2"/>
+<line x1="515" y1="333.0" x2="525" y2="343.0" stroke="#8B4513" stroke-width="1.5"/>
+<line x1="515" y1="343.0" x2="525" y2="333.0" stroke="#8B4513" stroke-width="1.5"/>
+<line x1="550" y1="320" x2="550" y2="338.0" stroke="#111111" stroke-width="2"/>
+<line x1="550" y1="362.0" x2="550" y2="380" stroke="#111111" stroke-width="2"/>
+<line x1="550" y1="338.0" x2="563.2" y2="360.0" stroke="#111111" stroke-width="2"/>
+<line x1="545" y1="333.0" x2="555" y2="343.0" stroke="#111111" stroke-width="1.5"/>
+<line x1="545" y1="343.0" x2="555" y2="333.0" stroke="#111111" stroke-width="1.5"/>
+<line x1="580" y1="320" x2="580" y2="338.0" stroke="#808080" stroke-width="2"/>
+<line x1="580" y1="362.0" x2="580" y2="380" stroke="#808080" stroke-width="2"/>
+<line x1="580" y1="338.0" x2="593.2" y2="360.0" stroke="#808080" stroke-width="2"/>
+<line x1="575" y1="333.0" x2="585" y2="343.0" stroke="#808080" stroke-width="1.5"/>
+<line x1="575" y1="343.0" x2="585" y2="333.0" stroke="#808080" stroke-width="1.5"/>
+<line x1="610" y1="320" x2="610" y2="380" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="516" y1="338" x2="594" y2="338" stroke="#777" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="625" y="345" font-size="13" text-anchor="start" fill="#111111" font-weight="bold">F2  dvärgbrytare C10 3p</text>
+<polyline points="520,380 520,410 900,410" fill="none" stroke="#8B4513" stroke-width="2"/>
+<polyline points="550,380 550,425 900,425" fill="none" stroke="#111111" stroke-width="2"/>
+<polyline points="580,380 580,440 900,440" fill="none" stroke="#808080" stroke-width="2"/>
+<polyline points="610,380 610,455 900,455" fill="none" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="650" cy="410" r="4" fill="#222222"/>
+<circle cx="680" cy="455" r="4" fill="#222222"/>
+<line x1="650" y1="410" x2="650" y2="480" stroke="#8B4513" stroke-width="2"/>
+<line x1="680" y1="455" x2="680" y2="480" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="650" y1="480" x2="650" y2="496.8" stroke="#8B4513" stroke-width="2"/>
+<line x1="650" y1="519.2" x2="650" y2="536" stroke="#8B4513" stroke-width="2"/>
+<line x1="650" y1="496.8" x2="662.32" y2="517.2" stroke="#8B4513" stroke-width="2"/>
+<line x1="680" y1="480" x2="680" y2="496.8" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="680" y1="519.2" x2="680" y2="536" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="680" y1="496.8" x2="692.32" y2="517.2" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="646" y1="497" x2="694" y2="497" stroke="#777" stroke-width="1.5" stroke-dasharray="5,4"/>
+<rect x="614.82" y="507" width="30.18" height="18" fill="white"/>
+<text x="642" y="520" font-size="13" text-anchor="end" fill="#111111" font-weight="bold">K2a</text>
+<line x1="650" y1="536" x2="650" y2="600" stroke="#8B4513" stroke-width="2"/>
+<line x1="680" y1="536" x2="680" y2="600" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="650" cy="600" r="5" fill="white" stroke="#333" stroke-width="1.5"/>
+<circle cx="680" cy="600" r="5" fill="white" stroke="#333" stroke-width="1.5"/>
+<circle cx="740" cy="425" r="4" fill="#222222"/>
+<circle cx="770" cy="455" r="4" fill="#222222"/>
+<line x1="740" y1="425" x2="740" y2="480" stroke="#111111" stroke-width="2"/>
+<line x1="770" y1="455" x2="770" y2="480" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="740" y1="480" x2="740" y2="496.8" stroke="#111111" stroke-width="2"/>
+<line x1="740" y1="519.2" x2="740" y2="536" stroke="#111111" stroke-width="2"/>
+<line x1="740" y1="496.8" x2="752.32" y2="517.2" stroke="#111111" stroke-width="2"/>
+<line x1="770" y1="480" x2="770" y2="496.8" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="770" y1="519.2" x2="770" y2="536" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="770" y1="496.8" x2="782.32" y2="517.2" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="736" y1="497" x2="784" y2="497" stroke="#777" stroke-width="1.5" stroke-dasharray="5,4"/>
+<rect x="704.82" y="507" width="30.18" height="18" fill="white"/>
+<text x="732" y="520" font-size="13" text-anchor="end" fill="#111111" font-weight="bold">K2b</text>
+<line x1="740" y1="536" x2="740" y2="600" stroke="#111111" stroke-width="2"/>
+<line x1="770" y1="536" x2="770" y2="600" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="740" cy="600" r="5" fill="white" stroke="#333" stroke-width="1.5"/>
+<circle cx="770" cy="600" r="5" fill="white" stroke="#333" stroke-width="1.5"/>
+<circle cx="830" cy="440" r="4" fill="#222222"/>
+<circle cx="860" cy="455" r="4" fill="#222222"/>
+<line x1="830" y1="440" x2="830" y2="480" stroke="#808080" stroke-width="2"/>
+<line x1="860" y1="455" x2="860" y2="480" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="830" y1="480" x2="830" y2="496.8" stroke="#808080" stroke-width="2"/>
+<line x1="830" y1="519.2" x2="830" y2="536" stroke="#808080" stroke-width="2"/>
+<line x1="830" y1="496.8" x2="842.32" y2="517.2" stroke="#808080" stroke-width="2"/>
+<line x1="860" y1="480" x2="860" y2="496.8" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="860" y1="519.2" x2="860" y2="536" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="860" y1="496.8" x2="872.32" y2="517.2" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="826" y1="497" x2="874" y2="497" stroke="#777" stroke-width="1.5" stroke-dasharray="5,4"/>
+<rect x="794.82" y="507" width="30.18" height="18" fill="white"/>
+<text x="822" y="520" font-size="13" text-anchor="end" fill="#111111" font-weight="bold">K2c</text>
+<line x1="830" y1="536" x2="830" y2="600" stroke="#808080" stroke-width="2"/>
+<line x1="860" y1="536" x2="860" y2="600" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="830" cy="600" r="5" fill="white" stroke="#333" stroke-width="1.5"/>
+<circle cx="860" cy="600" r="5" fill="white" stroke="#333" stroke-width="1.5"/>
+<rect x="647" y="567" width="209.28000000000003" height="16" fill="white"/>
+<text x="650" y="578" font-size="11" text-anchor="start" fill="#111111" font-weight="normal">AC-1 ≥ 20 A, 2-pol, spolar blad 2</text>
+<rect x="639.1692307692308" y="625" width="271.66153846153844" height="18" rx="4" fill="white" stroke="#333" stroke-width="1.5"/>
+<text x="775.0" y="636" font-size="11" text-anchor="middle" fill="#333" font-weight="normal">W03 värmetålig 5G1.5, 4,3 m · X1:1–6 + PE</text>
+<rect x="625" y="650" width="300" height="200" rx="0" fill="none" stroke="#7f5f00" stroke-width="2" stroke-dasharray="10,6"/>
+<text x="633" y="668" font-size="13" text-anchor="start" fill="#7f5f00" font-weight="bold">Elpatronens huvud (i tanken)</text>
+<line x1="650" y1="605" x2="650" y2="680" stroke="#8B4513" stroke-width="2"/>
+<line x1="650" y1="680" x2="650" y2="693.8" stroke="#8B4513" stroke-width="2"/>
+<line x1="650" y1="712.2" x2="650" y2="726" stroke="#8B4513" stroke-width="2"/>
+<line x1="650" y1="712.2" x2="640.8" y2="712.2" stroke="#8B4513" stroke-width="1.5"/>
+<line x1="650" y1="693.8" x2="638.5" y2="715.2" stroke="#8B4513" stroke-width="2"/>
+<line x1="650" y1="735" x2="650" y2="747.0" stroke="#8B4513" stroke-width="2"/>
+<line x1="650" y1="783.0" x2="650" y2="795" stroke="#8B4513" stroke-width="2"/>
+<rect x="641" y="747.0" width="18" height="36.0" rx="0" fill="#eee" stroke="#8B4513" stroke-width="2"/>
+<polyline points="650,795 650,820 680,820 680,605" fill="none" stroke="#1f5fbf" stroke-width="2"/>
+<text x="656" y="700" font-size="14" text-anchor="start" fill="#7f5f00" font-weight="normal">θ</text>
+<text x="664" y="772" font-size="12" text-anchor="start" fill="#111111" font-weight="normal">E1</text>
+<line x1="740" y1="605" x2="740" y2="680" stroke="#111111" stroke-width="2"/>
+<line x1="740" y1="680" x2="740" y2="693.8" stroke="#111111" stroke-width="2"/>
+<line x1="740" y1="712.2" x2="740" y2="726" stroke="#111111" stroke-width="2"/>
+<line x1="740" y1="712.2" x2="730.8" y2="712.2" stroke="#111111" stroke-width="1.5"/>
+<line x1="740" y1="693.8" x2="728.5" y2="715.2" stroke="#111111" stroke-width="2"/>
+<line x1="740" y1="735" x2="740" y2="747.0" stroke="#111111" stroke-width="2"/>
+<line x1="740" y1="783.0" x2="740" y2="795" stroke="#111111" stroke-width="2"/>
+<rect x="731" y="747.0" width="18" height="36.0" rx="0" fill="#eee" stroke="#111111" stroke-width="2"/>
+<polyline points="740,795 740,820 770,820 770,605" fill="none" stroke="#1f5fbf" stroke-width="2"/>
+<text x="746" y="700" font-size="14" text-anchor="start" fill="#7f5f00" font-weight="normal">θ</text>
+<text x="754" y="772" font-size="12" text-anchor="start" fill="#111111" font-weight="normal">E2</text>
+<line x1="830" y1="605" x2="830" y2="680" stroke="#808080" stroke-width="2"/>
+<line x1="830" y1="680" x2="830" y2="693.8" stroke="#808080" stroke-width="2"/>
+<line x1="830" y1="712.2" x2="830" y2="726" stroke="#808080" stroke-width="2"/>
+<line x1="830" y1="712.2" x2="820.8" y2="712.2" stroke="#808080" stroke-width="1.5"/>
+<line x1="830" y1="693.8" x2="818.5" y2="715.2" stroke="#808080" stroke-width="2"/>
+<line x1="830" y1="735" x2="830" y2="747.0" stroke="#808080" stroke-width="2"/>
+<line x1="830" y1="783.0" x2="830" y2="795" stroke="#808080" stroke-width="2"/>
+<rect x="821" y="747.0" width="18" height="36.0" rx="0" fill="#eee" stroke="#808080" stroke-width="2"/>
+<polyline points="830,795 830,820 860,820 860,605" fill="none" stroke="#1f5fbf" stroke-width="2"/>
+<text x="836" y="700" font-size="14" text-anchor="start" fill="#7f5f00" font-weight="normal">θ</text>
+<text x="844" y="772" font-size="12" text-anchor="start" fill="#111111" font-weight="normal">E3</text>
+<text x="640" y="875" font-size="12" text-anchor="start" fill="#111111" font-weight="normal">θ = elementtermostat 75–80 °C (i varje element)</text>
+<text x="640" y="892" font-size="12" text-anchor="start" fill="#111111" font-weight="normal">Överhettningsskydd ~90 °C, man. återst.: blad 2</text>
+<text x="640" y="909" font-size="12" text-anchor="start" fill="#111111" font-weight="normal">(helst ett som även bryter elementens ström)</text>
+<text x="640" y="926" font-size="12" text-anchor="start" fill="#111111" font-weight="normal">Element 230 V var, med N. Vid 400 V-element:</text>
+<text x="640" y="943" font-size="12" text-anchor="start" fill="#111111" font-weight="normal">triangel, ej N, 4G1.5 och 3-pol jordfelsbrytare.</text>
+<polyline points="905,182 905,840 860,840" fill="none" stroke="#2e9e3a" stroke-width="2" stroke-dasharray="6,4"/>
+<circle cx="905" cy="182" r="4" fill="#222222"/>
+<text x="925" y="838" font-size="11" text-anchor="start" fill="#2e9e3a" font-weight="normal">PE + tankens</text>
+<text x="925" y="852" font-size="11" text-anchor="start" fill="#2e9e3a" font-weight="normal">mantel 6 mm²</text>
+<rect x="1027" y="207" width="294.3" height="20" fill="white"/>
+<text x="1030" y="222" font-size="15" text-anchor="start" fill="#111111" font-weight="bold">Grupp 3 · 230 V hjälputrustning</text>
+<circle cx="980" cy="110" r="4" fill="#222222"/>
+<circle cx="1010" cy="164" r="4" fill="#222222"/>
+<line x1="980" y1="110" x2="980" y2="240" stroke="#8B4513" stroke-width="2"/>
+<line x1="1010" y1="164" x2="1010" y2="240" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="980" y1="240" x2="980" y2="258.0" stroke="#8B4513" stroke-width="2"/>
+<line x1="980" y1="282.0" x2="980" y2="300" stroke="#8B4513" stroke-width="2"/>
+<line x1="980" y1="258.0" x2="993.2" y2="280.0" stroke="#8B4513" stroke-width="2"/>
+<line x1="975" y1="253.0" x2="985" y2="263.0" stroke="#8B4513" stroke-width="1.5"/>
+<line x1="975" y1="263.0" x2="985" y2="253.0" stroke="#8B4513" stroke-width="1.5"/>
+<line x1="1010" y1="240" x2="1010" y2="258.0" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="1010" y1="282.0" x2="1010" y2="300" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="1010" y1="258.0" x2="1023.2" y2="280.0" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="976" y1="258" x2="1024" y2="258" stroke="#777" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="1030" y="262" font-size="13" text-anchor="start" fill="#111111" font-weight="bold">F3  personskyddsbrytare C10 typ A 30 mA, 1p+N</text>
+<text x="1030" y="280" font-size="11" text-anchor="start" fill="#111111" font-weight="normal">(lägg på L2 eller L3 om den fasen är lägre lastad)</text>
+<polyline points="980,300 980,330 1640,330" fill="none" stroke="#8B4513" stroke-width="2"/>
+<polyline points="1010,300 1010,348 1640,348" fill="none" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="1035" cy="330" r="4" fill="#222222"/>
+<circle cx="1059" cy="348" r="4" fill="#222222"/>
+<line x1="1035" y1="330" x2="1035" y2="400" stroke="#8B4513" stroke-width="2"/>
+<line x1="1059" y1="348" x2="1059" y2="400" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="1035" y1="400" x2="1035" y2="460" stroke="#8B4513" stroke-width="2"/>
+<line x1="1059" y1="400" x2="1059" y2="460" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="1035" y1="460" x2="1035" y2="560" stroke="#8B4513" stroke-width="2"/>
+<line x1="1059" y1="460" x2="1059" y2="560" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="1035" cy="520" r="5" fill="white" stroke="#333" stroke-width="1.5"/>
+<circle cx="1059" cy="520" r="5" fill="white" stroke="#333" stroke-width="1.5"/>
+<rect x="1033.3538461538462" y="537" width="27.292307692307688" height="18" rx="4" fill="white" stroke="#333" stroke-width="1.5"/>
+<text x="1047.0" y="548" font-size="11" text-anchor="middle" fill="#333" font-weight="normal">W04</text>
+<text x="1047" y="500" font-size="10" text-anchor="middle" fill="#111111" font-weight="normal">X1:10–11</text>
+<polyline points="1035,565 1047,590" fill="none" stroke="#8B4513" stroke-width="2"/>
+<polyline points="1059,565 1047,590" fill="none" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="1035" y1="560" x2="1035" y2="565" stroke="#8B4513" stroke-width="2"/>
+<line x1="1059" y1="560" x2="1059" y2="565" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="1047" cy="618" r="26" fill="white" stroke="#222222" stroke-width="2"/>
+<text x="1047" y="620" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">M2</text>
+<text x="1047" y="636" font-size="11" text-anchor="middle" fill="#111111" font-weight="normal">1~</text>
+<text x="1047" y="664" font-size="11" text-anchor="middle" fill="#111111" font-weight="bold">köldbärar-</text>
+<text x="1047" y="679" font-size="10" text-anchor="middle" fill="#111111" font-weight="normal">pump</text>
+<line x1="1075" y1="640" x2="1075" y2="650" stroke="#2e9e3a" stroke-width="2"/>
+<line x1="1061" y1="650" x2="1089" y2="650" stroke="#2e9e3a" stroke-width="2"/>
+<line x1="1066" y1="655" x2="1084" y2="655" stroke="#2e9e3a" stroke-width="2"/>
+<line x1="1071" y1="660" x2="1079" y2="660" stroke="#2e9e3a" stroke-width="2"/>
+<circle cx="1112" cy="330" r="4" fill="#222222"/>
+<circle cx="1136" cy="348" r="4" fill="#222222"/>
+<line x1="1112" y1="330" x2="1112" y2="400" stroke="#8B4513" stroke-width="2"/>
+<line x1="1136" y1="348" x2="1136" y2="400" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="1112" y1="400" x2="1112" y2="460" stroke="#8B4513" stroke-width="2"/>
+<line x1="1136" y1="400" x2="1136" y2="460" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="1112" y1="460" x2="1112" y2="560" stroke="#8B4513" stroke-width="2"/>
+<line x1="1136" y1="460" x2="1136" y2="560" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="1112" cy="520" r="5" fill="white" stroke="#333" stroke-width="1.5"/>
+<circle cx="1136" cy="520" r="5" fill="white" stroke="#333" stroke-width="1.5"/>
+<rect x="1110.3538461538462" y="537" width="27.292307692307688" height="18" rx="4" fill="white" stroke="#333" stroke-width="1.5"/>
+<text x="1124.0" y="548" font-size="11" text-anchor="middle" fill="#333" font-weight="normal">W05</text>
+<text x="1124" y="500" font-size="10" text-anchor="middle" fill="#111111" font-weight="normal">X1:12–13</text>
+<polyline points="1112,565 1124,590" fill="none" stroke="#8B4513" stroke-width="2"/>
+<polyline points="1136,565 1124,590" fill="none" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="1112" y1="560" x2="1112" y2="565" stroke="#8B4513" stroke-width="2"/>
+<line x1="1136" y1="560" x2="1136" y2="565" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="1124" cy="618" r="26" fill="white" stroke="#222222" stroke-width="2"/>
+<text x="1124" y="620" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">M3</text>
+<text x="1124" y="636" font-size="11" text-anchor="middle" fill="#111111" font-weight="normal">1~</text>
+<text x="1124" y="664" font-size="11" text-anchor="middle" fill="#111111" font-weight="bold">värmebärar-</text>
+<text x="1124" y="679" font-size="10" text-anchor="middle" fill="#111111" font-weight="normal">pump</text>
+<line x1="1152" y1="640" x2="1152" y2="650" stroke="#2e9e3a" stroke-width="2"/>
+<line x1="1138" y1="650" x2="1166" y2="650" stroke="#2e9e3a" stroke-width="2"/>
+<line x1="1143" y1="655" x2="1161" y2="655" stroke="#2e9e3a" stroke-width="2"/>
+<line x1="1148" y1="660" x2="1156" y2="660" stroke="#2e9e3a" stroke-width="2"/>
+<circle cx="1189" cy="330" r="4" fill="#222222"/>
+<circle cx="1213" cy="348" r="4" fill="#222222"/>
+<line x1="1189" y1="330" x2="1189" y2="400" stroke="#8B4513" stroke-width="2"/>
+<line x1="1213" y1="348" x2="1213" y2="400" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="1189" y1="400" x2="1189" y2="418.0" stroke="#8B4513" stroke-width="2"/>
+<line x1="1189" y1="442.0" x2="1189" y2="460" stroke="#8B4513" stroke-width="2"/>
+<line x1="1189" y1="418.0" x2="1202.2" y2="440.0" stroke="#8B4513" stroke-width="2"/>
+<line x1="1213" y1="400" x2="1213" y2="460" stroke="#1f5fbf" stroke-width="2"/>
+<text x="1179" y="440" font-size="13" text-anchor="end" fill="#111111" font-weight="bold">K3</text>
+<line x1="1189" y1="460" x2="1189" y2="560" stroke="#8B4513" stroke-width="2"/>
+<line x1="1213" y1="460" x2="1213" y2="560" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="1189" cy="520" r="5" fill="white" stroke="#333" stroke-width="1.5"/>
+<circle cx="1213" cy="520" r="5" fill="white" stroke="#333" stroke-width="1.5"/>
+<rect x="1187.3538461538462" y="537" width="27.292307692307688" height="18" rx="4" fill="white" stroke="#333" stroke-width="1.5"/>
+<text x="1201.0" y="548" font-size="11" text-anchor="middle" fill="#333" font-weight="normal">W26</text>
+<text x="1201" y="500" font-size="10" text-anchor="middle" fill="#111111" font-weight="normal">X1:14–15</text>
+<polyline points="1189,565 1201,590" fill="none" stroke="#8B4513" stroke-width="2"/>
+<polyline points="1213,565 1201,590" fill="none" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="1189" y1="560" x2="1189" y2="565" stroke="#8B4513" stroke-width="2"/>
+<line x1="1213" y1="560" x2="1213" y2="565" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="1201" cy="618" r="26" fill="white" stroke="#222222" stroke-width="2"/>
+<text x="1201" y="620" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">M4</text>
+<text x="1201" y="636" font-size="11" text-anchor="middle" fill="#111111" font-weight="normal">1~</text>
+<text x="1201" y="664" font-size="11" text-anchor="middle" fill="#111111" font-weight="bold">radiator-</text>
+<text x="1201" y="679" font-size="10" text-anchor="middle" fill="#111111" font-weight="normal">pump</text>
+<line x1="1229" y1="640" x2="1229" y2="650" stroke="#2e9e3a" stroke-width="2"/>
+<line x1="1215" y1="650" x2="1243" y2="650" stroke="#2e9e3a" stroke-width="2"/>
+<line x1="1220" y1="655" x2="1238" y2="655" stroke="#2e9e3a" stroke-width="2"/>
+<line x1="1225" y1="660" x2="1233" y2="660" stroke="#2e9e3a" stroke-width="2"/>
+<circle cx="1266" cy="330" r="4" fill="#222222"/>
+<circle cx="1290" cy="348" r="4" fill="#222222"/>
+<line x1="1266" y1="330" x2="1266" y2="400" stroke="#8B4513" stroke-width="2"/>
+<line x1="1290" y1="348" x2="1290" y2="400" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="1266" y1="400" x2="1266" y2="418.0" stroke="#8B4513" stroke-width="2"/>
+<line x1="1266" y1="442.0" x2="1266" y2="460" stroke="#8B4513" stroke-width="2"/>
+<line x1="1266" y1="418.0" x2="1279.2" y2="440.0" stroke="#8B4513" stroke-width="2"/>
+<line x1="1290" y1="400" x2="1290" y2="460" stroke="#1f5fbf" stroke-width="2"/>
+<text x="1256" y="440" font-size="13" text-anchor="end" fill="#111111" font-weight="bold">K4</text>
+<line x1="1266" y1="460" x2="1266" y2="560" stroke="#8B4513" stroke-width="2"/>
+<line x1="1290" y1="460" x2="1290" y2="560" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="1266" cy="520" r="5" fill="white" stroke="#333" stroke-width="1.5"/>
+<circle cx="1290" cy="520" r="5" fill="white" stroke="#333" stroke-width="1.5"/>
+<rect x="1264.3538461538462" y="537" width="27.292307692307688" height="18" rx="4" fill="white" stroke="#333" stroke-width="1.5"/>
+<text x="1278.0" y="548" font-size="11" text-anchor="middle" fill="#333" font-weight="normal">W28</text>
+<text x="1278" y="500" font-size="10" text-anchor="middle" fill="#111111" font-weight="normal">X1:16–17</text>
+<polyline points="1266,565 1278,590" fill="none" stroke="#8B4513" stroke-width="2"/>
+<polyline points="1290,565 1278,590" fill="none" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="1266" y1="560" x2="1266" y2="565" stroke="#8B4513" stroke-width="2"/>
+<line x1="1290" y1="560" x2="1290" y2="565" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="1278" cy="618" r="26" fill="white" stroke="#222222" stroke-width="2"/>
+<text x="1278" y="620" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">M5</text>
+<text x="1278" y="636" font-size="11" text-anchor="middle" fill="#111111" font-weight="normal">1~</text>
+<text x="1278" y="664" font-size="11" text-anchor="middle" fill="#111111" font-weight="bold">kyl-</text>
+<text x="1278" y="679" font-size="10" text-anchor="middle" fill="#111111" font-weight="normal">pump (tillval)</text>
+<line x1="1306" y1="640" x2="1306" y2="650" stroke="#2e9e3a" stroke-width="2"/>
+<line x1="1292" y1="650" x2="1320" y2="650" stroke="#2e9e3a" stroke-width="2"/>
+<line x1="1297" y1="655" x2="1315" y2="655" stroke="#2e9e3a" stroke-width="2"/>
+<line x1="1302" y1="660" x2="1310" y2="660" stroke="#2e9e3a" stroke-width="2"/>
+<circle cx="1343" cy="330" r="4" fill="#222222"/>
+<circle cx="1367" cy="348" r="4" fill="#222222"/>
+<line x1="1343" y1="330" x2="1343" y2="400" stroke="#8B4513" stroke-width="2"/>
+<line x1="1367" y1="348" x2="1367" y2="400" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="1343" y1="400" x2="1343" y2="418.0" stroke="#8B4513" stroke-width="2"/>
+<line x1="1343" y1="442.0" x2="1343" y2="460" stroke="#8B4513" stroke-width="2"/>
+<line x1="1343" y1="442.0" x2="1331.0" y2="442.0" stroke="#8B4513" stroke-width="1.5"/>
+<line x1="1343" y1="418.0" x2="1328.0" y2="445.0" stroke="#8B4513" stroke-width="2"/>
+<line x1="1367" y1="400" x2="1367" y2="418.0" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="1367" y1="442.0" x2="1367" y2="460" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="1367" y1="442.0" x2="1355.0" y2="442.0" stroke="#1f5fbf" stroke-width="1.5"/>
+<line x1="1367" y1="418.0" x2="1352.0" y2="445.0" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="1339" y1="424" x2="1381" y2="424" stroke="#777" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="1325" y="440" font-size="13" text-anchor="end" fill="#111111" font-weight="bold">KF</text>
+<line x1="1343" y1="460" x2="1343" y2="560" stroke="#8B4513" stroke-width="2"/>
+<line x1="1367" y1="460" x2="1367" y2="560" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="1343" cy="520" r="5" fill="white" stroke="#333" stroke-width="1.5"/>
+<circle cx="1367" cy="520" r="5" fill="white" stroke="#333" stroke-width="1.5"/>
+<rect x="1341.3538461538462" y="537" width="27.292307692307688" height="18" rx="4" fill="white" stroke="#333" stroke-width="1.5"/>
+<text x="1355.0" y="548" font-size="11" text-anchor="middle" fill="#333" font-weight="normal">W06</text>
+<text x="1355" y="500" font-size="10" text-anchor="middle" fill="#111111" font-weight="normal">X1:18–19</text>
+<polyline points="1343,565 1355,590" fill="none" stroke="#8B4513" stroke-width="2"/>
+<polyline points="1367,565 1355,590" fill="none" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="1343" y1="560" x2="1343" y2="565" stroke="#8B4513" stroke-width="2"/>
+<line x1="1367" y1="560" x2="1367" y2="565" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="1355" cy="618" r="26" fill="white" stroke="#222222" stroke-width="2"/>
+<text x="1355" y="620" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">M6</text>
+<text x="1355" y="636" font-size="11" text-anchor="middle" fill="#111111" font-weight="normal">1~</text>
+<text x="1355" y="664" font-size="11" text-anchor="middle" fill="#111111" font-weight="bold">ejektor-</text>
+<text x="1355" y="679" font-size="10" text-anchor="middle" fill="#111111" font-weight="normal">fläkt</text>
+<line x1="1383" y1="640" x2="1383" y2="650" stroke="#2e9e3a" stroke-width="2"/>
+<line x1="1369" y1="650" x2="1397" y2="650" stroke="#2e9e3a" stroke-width="2"/>
+<line x1="1374" y1="655" x2="1392" y2="655" stroke="#2e9e3a" stroke-width="2"/>
+<line x1="1379" y1="660" x2="1387" y2="660" stroke="#2e9e3a" stroke-width="2"/>
+<circle cx="1420" cy="330" r="4" fill="#222222"/>
+<circle cx="1444" cy="348" r="4" fill="#222222"/>
+<line x1="1420" y1="330" x2="1420" y2="400" stroke="#8B4513" stroke-width="2"/>
+<line x1="1444" y1="348" x2="1444" y2="400" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="1420" y1="400" x2="1420" y2="418.0" stroke="#8B4513" stroke-width="2"/>
+<line x1="1420" y1="442.0" x2="1420" y2="460" stroke="#8B4513" stroke-width="2"/>
+<line x1="1420" y1="418.0" x2="1433.2" y2="440.0" stroke="#8B4513" stroke-width="2"/>
+<line x1="1444" y1="400" x2="1444" y2="460" stroke="#1f5fbf" stroke-width="2"/>
+<text x="1410" y="440" font-size="13" text-anchor="end" fill="#111111" font-weight="bold">K5</text>
+<line x1="1420" y1="460" x2="1420" y2="560" stroke="#8B4513" stroke-width="2"/>
+<line x1="1444" y1="460" x2="1444" y2="560" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="1420" cy="520" r="5" fill="white" stroke="#333" stroke-width="1.5"/>
+<circle cx="1444" cy="520" r="5" fill="white" stroke="#333" stroke-width="1.5"/>
+<rect x="1418.3538461538462" y="537" width="27.292307692307688" height="18" rx="4" fill="white" stroke="#333" stroke-width="1.5"/>
+<text x="1432.0" y="548" font-size="11" text-anchor="middle" fill="#333" font-weight="normal">W29</text>
+<text x="1432" y="500" font-size="10" text-anchor="middle" fill="#111111" font-weight="normal">X1:20–21</text>
+<polyline points="1420,565 1432,590" fill="none" stroke="#8B4513" stroke-width="2"/>
+<polyline points="1444,565 1432,590" fill="none" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="1420" y1="560" x2="1420" y2="565" stroke="#8B4513" stroke-width="2"/>
+<line x1="1444" y1="560" x2="1444" y2="565" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="1432" cy="618" r="26" fill="white" stroke="#222222" stroke-width="2"/>
+<text x="1432" y="620" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">M8</text>
+<text x="1432" y="636" font-size="11" text-anchor="middle" fill="#111111" font-weight="normal">1~</text>
+<text x="1432" y="664" font-size="11" text-anchor="middle" fill="#111111" font-weight="bold">utedelens</text>
+<text x="1432" y="679" font-size="10" text-anchor="middle" fill="#111111" font-weight="normal">fläkt</text>
+<line x1="1460" y1="640" x2="1460" y2="650" stroke="#2e9e3a" stroke-width="2"/>
+<line x1="1446" y1="650" x2="1474" y2="650" stroke="#2e9e3a" stroke-width="2"/>
+<line x1="1451" y1="655" x2="1469" y2="655" stroke="#2e9e3a" stroke-width="2"/>
+<line x1="1456" y1="660" x2="1464" y2="660" stroke="#2e9e3a" stroke-width="2"/>
+<text x="1035" y="730" font-size="11" text-anchor="start" fill="#111111" font-weight="normal">K3 spole via B7 gränstermostat 60 °C på radiatorernas framledning (stoppar M4 via ledning).</text>
+<text x="1035" y="746" font-size="11" text-anchor="start" fill="#111111" font-weight="normal">K3, K4, K5: gränssnittsrelä, spole 24 V, kontakt 230 V 10 A (spolar: blad 3, A2 kanal 5/6/8).</text>
+<text x="1035" y="762" font-size="11" text-anchor="start" fill="#111111" font-weight="normal">M8: utedelens egen fläkt om den är en 230 V AC-motor (behåll driftkondensatorn), annars en 230 V EC-fläkt</text>
+<text x="1035" y="778" font-size="11" text-anchor="start" fill="#111111" font-weight="normal">med fast varvtal. W29 H07RN-F 3G1.5, 10 m, utomhus; låsbar servicebrytare vid utedelen.</text>
+<text x="1035" y="794" font-size="11" text-anchor="start" fill="#111111" font-weight="normal">KF: kontaktor med brytande huvudpoler; fläkten går när KF INTE är spänningssatt (blad 2).</text>
+<text x="1035" y="810" font-size="11" text-anchor="start" fill="#111111" font-weight="normal">W06 fläkt 8 m: 1,0 V fall i drift, 2,9 V vid start (1,3 %), 1,5 mm² räcker.</text>
+<circle cx="1515" cy="330" r="4" fill="#222222"/>
+<circle cx="1531" cy="348" r="4" fill="#222222"/>
+<line x1="1515" y1="330" x2="1515" y2="470" stroke="#8B4513" stroke-width="2"/>
+<line x1="1531" y1="348" x2="1531" y2="470" stroke="#1f5fbf" stroke-width="2"/>
+<rect x="1501" y="470" width="46" height="70" rx="0" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="1524" y="500" font-size="13" text-anchor="middle" fill="#111111" font-weight="bold">G1</text>
+<text x="1524" y="520" font-size="11" text-anchor="middle" fill="#111111" font-weight="normal">~/=</text>
+<circle cx="1585" cy="330" r="4" fill="#222222"/>
+<circle cx="1601" cy="348" r="4" fill="#222222"/>
+<line x1="1585" y1="330" x2="1585" y2="470" stroke="#8B4513" stroke-width="2"/>
+<line x1="1601" y1="348" x2="1601" y2="470" stroke="#1f5fbf" stroke-width="2"/>
+<rect x="1571" y="470" width="46" height="70" rx="0" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="1594" y="500" font-size="13" text-anchor="middle" fill="#111111" font-weight="bold">G2</text>
+<text x="1594" y="520" font-size="11" text-anchor="middle" fill="#111111" font-weight="normal">~/=</text>
+<circle cx="1640" cy="330" r="4" fill="#222222"/>
+<circle cx="1656" cy="348" r="4" fill="#222222"/>
+<line x1="1640" y1="330" x2="1640" y2="470" stroke="#8B4513" stroke-width="2"/>
+<line x1="1656" y1="348" x2="1656" y2="470" stroke="#1f5fbf" stroke-width="2"/>
+<rect x="1626" y="470" width="46" height="70" rx="0" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="1649" y="500" font-size="13" text-anchor="middle" fill="#111111" font-weight="bold">G3</text>
+<text x="1649" y="520" font-size="11" text-anchor="middle" fill="#111111" font-weight="normal">~/=</text>
+<text x="1505" y="570" font-size="11" text-anchor="start" fill="#111111" font-weight="normal">G1 24 V DC 100 W, HDR-100-24</text>
+<text x="1505" y="585" font-size="11" text-anchor="start" fill="#111111" font-weight="normal">G2 24 V AC 30 VA, skyddstrafo</text>
+<text x="1505" y="600" font-size="11" text-anchor="start" fill="#111111" font-weight="normal">G3 5 V 15 W, HDR-15-5 (Winsen)</text>
+<text x="1505" y="615" font-size="11" text-anchor="start" fill="#111111" font-weight="normal">Utgångar: blad 4a</text>
+<text x="1505" y="630" font-size="11" text-anchor="start" fill="#111111" font-weight="normal">230 V bara på ingångarna</text>
+<rect x="30" y="895" width="580" height="195" rx="0" fill="#fafafa" stroke="#bbb" stroke-width="1"/>
+<text x="45" y="918" font-size="13" text-anchor="start" fill="#111111" font-weight="normal">Noter</text>
+<text x="45" y="937" font-size="13" text-anchor="start" fill="#111111" font-weight="normal">• Aldrig kompressor &gt; 60 rps och elpatronsteg samtidigt (matning 16 A).</text>
+<text x="45" y="956" font-size="13" text-anchor="start" fill="#111111" font-weight="normal">• Grupp 1 saknar jordfelsbrytare: C16 ska lösa ensam, så slinga &lt; ~1,4 Ω</text>
+<text x="45" y="975" font-size="13" text-anchor="start" fill="#111111" font-weight="normal">  vid omriktarens ingång (mät). Den läcker &gt; 3,5 mA: två PE i W01.</text>
+<text x="45" y="994" font-size="13" text-anchor="start" fill="#111111" font-weight="normal">• Fasfärger: L1 brun, L2 svart, L3 grå, N blå, PE gröngul.</text>
+<text x="45" y="1013" font-size="13" text-anchor="start" fill="#111111" font-weight="normal">• X1 = numrerad plintrad, 400 V-halvan. PE för pumpar/fläkt till jordskenan.</text>
+<text x="45" y="1032" font-size="13" text-anchor="start" fill="#111111" font-weight="normal">• Allt på bladet sitter i 400 V-halvan, utom fältutrustningen.</text>
+<text x="45" y="1051" font-size="13" text-anchor="start" fill="#111111" font-weight="normal">• K1 faller bara vid säkerhetsutlösning; omriktaren startar/stoppar motorn.</text>
+<text x="45" y="1070" font-size="13" text-anchor="start" fill="#111111" font-weight="normal">• W01 fall vid 16 A: 0,25 V per m (1,9 % vid 30 m). Över 45 m: 4 mm².</text>
+<rect x="10" y="10" width="1680" height="1180" rx="0" fill="none" stroke="#333" stroke-width="2"/>
+<text x="30" y="48" font-size="26" text-anchor="start" fill="#111111" font-weight="bold">1 · Kraft: 400 V-matning, tre grupper, 230 V-laster</text>
+<rect x="1180" y="1105" width="500" height="75" rx="0" fill="white" stroke="#333" stroke-width="1.5"/>
+<text x="1192" y="1127" font-size="13" text-anchor="start" fill="#111111" font-weight="normal">8 kW bergvärmepump R290 · kopplingsscheman</text>
+<text x="1192" y="1146" font-size="13" text-anchor="start" fill="#111111" font-weight="normal">Blad 1 av 4 · ritat 2026-12-26 · från docs/electrical-wiring-plan.md</text>
+<text x="1192" y="1165" font-size="13" text-anchor="start" fill="#111111" font-weight="normal">Orange streckad = ej bekräftat i manual: kontrollera före inkoppling</text>
+</svg>

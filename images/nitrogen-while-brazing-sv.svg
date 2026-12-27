@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" font-family="Arial, Helvetica, sans-serif" font-size="20">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f6fb2"/></marker></defs>
+<rect width="900" height="640" fill="#fff"/>
+<text x="30" y="40" font-size="25" font-weight="bold">Omgång 1: rörkretsen, utan kompressor</text>
+<g fill="none" stroke="#1f6fb2" stroke-width="7">
+<path d="M150 120H232" marker-end="url(#a)"/><path d="M360 120H412" marker-end="url(#a)"/><path d="M530 120H582" marker-end="url(#a)"/><path d="M700 120H752" marker-end="url(#a)"/>
+<path d="M815 155V222H708" marker-end="url(#a)"/><path d="M530 222H378" marker-end="url(#a)"/></g>
+<g stroke="#333" stroke-width="2" text-anchor="middle">
+<g fill="#dbeafe"><rect x="30" y="85" width="120" height="70" rx="8"/></g>
+<g fill="#fde2d3"><rect x="240" y="85" width="120" height="70" rx="8"/></g>
+<g fill="#f3f4f6"><rect x="420" y="85" width="110" height="70" rx="8"/><rect x="590" y="85" width="110" height="70" rx="8"/><rect x="760" y="85" width="110" height="70" rx="8"/></g>
+<g fill="#d8f0e3"><rect x="530" y="187" width="170" height="70" rx="8"/></g>
+<g fill="#fff"><rect x="170" y="187" width="200" height="70" rx="8" stroke-dasharray="7 5"/></g></g>
+<g text-anchor="middle">
+<text x="90" y="114" font-weight="bold">Kvävgas</text><text x="90" y="140">IN</text>
+<text x="300" y="127">Kondensor</text><text x="475" y="127">Torkfilter</text><text x="645" y="114">Syn-</text><text x="645" y="140">glas</text>
+<text x="815" y="114">Ventil,</text><text x="815" y="140">öppen</text><text x="615" y="228">Förångare</text>
+<text x="270" y="216" font-weight="bold">Kvävgas UT</text><text x="270" y="242">litet hål i ett lock</text></g>
+<text x="30" y="292">In i det öppna hetgasröret, ut ur det öppna sugröret.</text>
+<line x1="30" x2="870" y1="322" y2="322" stroke="#bbb" stroke-width="2"/>
+<text x="30" y="362" font-size="25" font-weight="bold">Omgång 3: de två fogarna till kompressorn</text>
+<g fill="none" stroke="#1f6fb2" stroke-width="7">
+<path d="M400 455H352" marker-end="url(#a)"/><path d="M400 550H352" marker-end="url(#a)"/>
+<path d="M210 455H168" marker-end="url(#a)"/><path d="M210 550H168" marker-end="url(#a)"/>
+<path d="M650 502H596" marker-end="url(#a)"/></g>
+<g stroke="#333" stroke-width="2"><rect x="400" y="410" width="190" height="180" rx="8" fill="#f3f4f6"/>
+<rect x="655" y="462" width="215" height="80" rx="8" fill="#dbeafe"/>
+<rect x="30" y="425" width="130" height="58" rx="8" fill="#fff" stroke-dasharray="7 5"/><rect x="30" y="521" width="130" height="58" rx="8" fill="#fff" stroke-dasharray="7 5"/></g>
+<g fill="#d9480f"><circle cx="280" cy="455" r="13"/><circle cx="280" cy="550" r="13"/></g>
+<path d="M210 455H345M210 550H345" stroke="#1f6fb2" stroke-width="7"/>
+<g fill="#d9480f"><circle cx="280" cy="455" r="13"/><circle cx="280" cy="550" r="13"/></g>
+<g text-anchor="middle"><text x="495" y="492">Färdig</text><text x="495" y="518">rörkrets</text>
+<text x="762" y="494" font-weight="bold">Kvävgas IN</text><text x="762" y="522">vätskeuttaget</text>
+<text x="95" y="448" font-weight="bold">UT</text><text x="95" y="472">hetgasuttag</text>
+<text x="95" y="544" font-weight="bold">UT</text><text x="95" y="568">suguttag</text>
+<text x="280" y="430" fill="#d9480f">hetgasfog</text><text x="280" y="525" fill="#d9480f">sugfog</text></g>
+<text x="30" y="620">Ventilinsatserna ur alla tre uttagen. Gasen passerar fogen och går ut vid kompressorn.</text>
+</svg>

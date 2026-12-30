@@ -1,6 +1,6 @@
 # Stycklista (BOM) med köplänkar
 
-Version: 24 dec 2026, eftermiddag (verkliga priser för omriktare, skåp, jordfelsbrytare, ställdon; tillvalsdelar borttagna ur totalsumman; 24 dec kväll: frånluftsfläkten räknas som en ny ATEX-fläkt medan billigare alternativ övervägs). Den här listan ersätter de utspridda deltabellerna i `design-sizing.md` och `electrical-wiring-plan.md` där de skiljer sig. Den följer det som gäller nu: EEV och regulator från Sanhua, kompressorn APB42, Danfoss mikroplattväxlare, mindre låda, ingen gasdetektor.
+Version: 24 dec 2026, eftermiddag (verkliga priser för omriktare, skåp, jordfelsbrytare, ställdon; tillvalsdelar borttagna ur totalsumman; 24 dec kväll: frånluftsfläkten räknas som en ny ATEX-fläkt medan billigare alternativ övervägs). Den här listan ersätter de utspridda deltabellerna i `design-sizing.md` och `electrical-wiring-plan.md` där de skiljer sig. Den följer det som gäller nu: EEV och regulator från Sanhua, kompressorn APB42, Danfoss Micro Plate-värmeväxlare, mindre låda, ingen gasdetektor.
 
 **Så läser du länkkolumnen**
 
@@ -27,8 +27,8 @@ Varje del på propansidan måste vara klassad för R290 och PS ≥ 30 bar(g) på
 
 | Del | Artikelnummer | Anslutningar | Tryckklass | Antal | Pris | Var den köps |
 |---|---|---|---|---|---|---|
-| Kondensor, mikroplatta, 30 plattor, godkänd för R290 | Danfoss **H62L-CZ-30**, **111B8363** | Köldmedium: 5/8" hetgas in, 1/4" vätska ut (lödning). Vatten: G1¼ | 49 bar på köldmediesidan | 1 | Inte offentligt (≈ 2 500–4 500 kr) | ✅ [Danfoss butik](https://store.danfoss.com/en/p/111B8363) (inget pris visas, beställ via en Danfoss-grossist: Kruff, Frigopartners, Refrico) |
-| Förångare, mikroplatta, 36 plattor | Danfoss **H39L-EZU-36**, **111B8655** | Köldmedium: 8,2 mm (≈ 5/16") vätska in, 5/8" suggas ut (lödning). Köldbärare: G1 | PS ≥ 30 bar(g) (kontrollera databladet) | 1 | Inte offentligt (≈ 2 000–4 000 kr) | ✅ [Danfoss butik Sverige](https://store.danfoss.com/se/en/p/111B8655) (inget pris visas, beställ via grossist) |
+| Kondensor, Micro Plate, 30 plattor, godkänd för R290 | Danfoss **H62L-CZ-30**, **111B8363** | Köldmedium: 5/8" hetgas in, 1/4" vätska ut (lödning). Vatten: G1¼ | 49 bar på köldmediesidan | 1 | Inte offentligt (≈ 2 500–4 500 kr) | ✅ [Danfoss butik](https://store.danfoss.com/en/p/111B8363) (inget pris visas, beställ via en Danfoss-grossist: Kruff, Frigopartners, Refrico) |
+| Förångare, Micro Plate, 36 plattor | Danfoss **H39L-EZU-36**, **111B8655** | Köldmedium: 8,2 mm (≈ 5/16") vätska in, 5/8" suggas ut (lödning). Köldbärare: G1 | PS ≥ 30 bar(g) (kontrollera databladet) | 1 | Inte offentligt (≈ 2 000–4 000 kr) | ✅ [Danfoss butik Sverige](https://store.danfoss.com/se/en/p/111B8655) (inget pris visas, beställ via grossist) |
 | Elektronisk expansionsventil, säte 2,0 mm, Kv 0,16 | Sanhua **DPF(T01)2.0C**, 10130392402 (eller L-versionen 10130409402). **Beställ R290-versionen** och be om dess PED/CE-försäkran | 1/4" (6,35 mm) lödning | MOP 49 bar | 1 | ≈ 500–900 kr | 🔎 [BRGroup, Sanhuas EEV-sortiment](https://e-brgroup.eu/en/1056-electronic-expansion-valves) (Litauen; listar DPF 1.8C och 2.2C, fråga efter 2.0C) eller Sanhua Europe (info@sanhuaeurope.com) |
 | EEV-spole, 12 V unipolär | Sanhua **PQ-M10012-004002** | Spolens egen kabel | – | 1 | ≈ 200–400 kr | 🔎 samma som ventilen, säljs oftast som sats |
 | Torkfilter, solid kärna, liten storlek (ändrat 24 dec 2026 från DML 083s, sparar cirka 30 g propan) | Danfoss **DML 033s**, 023Z4555 (listat som 32-pack; be grossisten om ett exemplar) | 3/8" lödning, samma som förut | 46 bar, godkänt för R290 (14,6 kW) | 1 | Pris efter inloggning (≈ 200–350 kr) | ✅ [Danfoss butik](https://store.danfoss.com/en/p/023Z4555) (inget pris visas, beställ via en grossist) |

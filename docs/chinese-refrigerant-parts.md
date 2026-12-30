@@ -16,7 +16,7 @@ som köldmediekretsen kostar, inte hälften.
 |---|---|---|---|
 | EEV + överhettningsregulator | Danfoss ETS 6 + Carel EVD0000E20 (bara regulatorn €469 hos Frigopartners) | Sanhua DPF-T/LPF-T-ventil + SEC61x-regulator | **OK byte.** En sats med ventil, regulator, tryckgivare och NTC kostar €281 hos BRGroup (Litauen). Sparar ~3–5 tkr och tar bort osäkerheten kring EVD/ETS-kompatibilitet. |
 | Tryckgivare | Danfoss/Carel | Sanhua YCQB i "HC"-version (kolväte) | **OK byte** om de köps från en EU-återförsäljare. En ingår i Sanhuas sats. |
-| Lödda plattvärmeväxlare | Danfoss H62L-CZ / H39L-EZU mikroplatta | Sanhua BPHE (godkänd för R290, PED, upp till 50 bar); Kaori (Taiwan) asymmetriska R290-serie | **Nej (kontrollerat i detalj nedan).** Alla som hittades rymmer mer propan eller har lägre tryckklass. |
+| Lödda plattvärmeväxlare | Danfoss H62L-CZ / H39L-EZU Micro Plate | Sanhua BPHE (godkänd för R290, PED, upp till 50 bar); Kaori (Taiwan) asymmetriska R290-serie | **Nej (kontrollerat i detalj nedan).** Alla som hittades rymmer mer propan eller har lägre tryckklass. |
 | Kompressor | SCI APB42FAAMT (tillverkad i Thailand, ~€400 hos Hawco) | Highly TH WHP10200 tvillingrotary, 41,8 cc, R290, 380 V som tillval | **Nej.** En riktig motsvarighet på papperet, men se varningarna. |
 | Torkfilter, synglas | Danfoss DML 033s m.m. | Sanhua torkfilter / synglas | **Inte värt det.** Sparar några hundralappar; Sanhua är bra om det är R290-godkänt, namnlöst är det inte. |
 | HP/LP-pressostater | Täta/hermetiska brytare | Billiga kinesiska brytare | **Nej.** De flesta har öppna kontakter (gnistor); inne i A3-lådan måste de vara täta. |
@@ -37,7 +37,7 @@ som köldmediekretsen kostar, inte hälften.
 
 Noteringar:
 - Sanhuas egen tabell för R290-värmepumpar sätter en maskin på 10 kW (cirka 40 cc kompressor) på S40AH-24…44 eller S60BH-14…32 plattor. De siffrorna gäller vid 7,2 °C förångning (luftvärmepump). Vår köldbärare vid −6 °C behöver mer yta, så skillnaden i volym blir större.
-- Volym per plattyta, köldmediesidan: Danfoss mikroplatta ≈0,7, Sanhua S65A ≈0,95, S40A ≈1,3, S20D ≈1,1 L per m² av en platta (ungefärligt, från yttermåtten).
+- Volym per plattyta, köldmediesidan: Danfoss Micro Plate ≈0,7, Sanhua S65A ≈0,95, S40A ≈1,3, S20D ≈1,1 L per m² av en platta (ungefärligt, från yttermåtten).
 - Var man köper Sanhua: Sanhua International Europe (Madrid, info@sanhuaeurope.com) eller deras återförsäljarlista; inga butikspriser hittade.
 
 Källor: [Sanhuas BPHE-broschyr 2025-11](https://cdn.sanhuaeurope.co.uk/new_content/static/uploads/files/catalogue/bphe-brochure-english-202511-pdf-1790691172.pdf), [Sanhuas värmepumpskomponenter 2023 (Hawco)](https://www.hawco.co.uk/content/files/brochures/refrigeration/sanhua/sanhua-heat-pump-components-2023-single%20page.pdf), [Sanhua Europes R290-sida](https://www.sanhuaeurope.com/en/products/solutions-for-r290), [Kaoris BPHE-katalog 2024](https://ecotherm.ca/images/sampledata/pdf/kaori/KAORI_BPHE_Catalog-V202401.pdf), [Danfoss H62L-CZ 40 plattor](https://store.danfoss.com/en/p/111B8365).

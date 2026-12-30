@@ -23,7 +23,7 @@ Här är det viktigaste i korthet.
 - Cirka 8 kW, köldbärare/vatten, varvtalsstyrd. 400 V 3-fas.
 - R290, beräknad fyllning 210–430 g, tak 400 g, ingen vätskebehållare.
 - Kompressor ME-SCI **APB42FAAMT** (BLDC-scroll 42 cc) på en Invertek **Optidrive Coolvert**.
-- Danfoss mikroplatte-VVX: kondensor **H62L-CZ** 30 plattor, förångare **H39L-EZU** 36 plattor.
+- Danfoss Micro Plate-värmeväxlare: kondensor **H62L-CZ** 30 plattor, förångare **H39L-EZU** 36 plattor.
 - Expansionsventil Sanhua **DPF 2.0C** med egen överhettningsregulator Sanhua **SEC611-R6**.
 - Hårdlödd krets utan kulventiler, byggd i sex moduler som var för sig går att serva eller byta.
 - Värmen går till en **ackumulatortank** på 500–700 L med tappvattenväxlare, och därifrån till radiatorer och pool. Frikyla från borrhålet på sommaren som tillval.
@@ -45,11 +45,11 @@ Här är det viktigaste i korthet.
 3. **Sanhua DPF + SEC611:** erfarenheter, och finns det en svensk eller nordisk återförsäljare som kan leverera R290-versionen med PED/CE-papper?
 4. **Täta, R290-godkända HP- och LP-pressostater:** vilka artikelnummer använder ni?
 5. **Oljeretur vid låga varv:** räcker 5/8" sugledning med fall mot kompressorn och en oljeboost varannan timme vid 15–20 rps?
-6. **Fyllningen 210–430 g:** låter det rimligt med två mikroplatte-VVX och kort vätskeledning? Var brukar sådana här kretsar hamna?
+6. **Fyllningen 210–430 g:** låter det rimligt med två Micro Plate-värmeväxlare och kort vätskeledning? Var brukar sådana här kretsar hamna?
 7. **Varmvatten via ackumulatortank:** laddning upp till cirka 57 °C med sänkt varvtal på slutet, för att hålla hetgasen under 120 °C. Hur gör ni, och hur kopplar ni tanken (topp och mitt)?
 8. **Utedel som förvärmare för köldbäraren:** har någon gjort det med en gammal luftvärmepumps utedel? Vad finns att tänka på?
 9. **Spara borrhålet till de kalla veckorna:** mina loggdata tyder på att hur mycket värme som tagits ur borrhålet månaderna före en köldknäpp bara ändrar köldbärartemperaturen med under 0,1 °C. Det som begränsar verkar vara hur snabbt hålet ger värme under en kall vecka, inte hur mycket som finns kvar. Har ni mätt något liknande på era borrhål? Gör det någon skillnad att avlasta borrhålet på hösten?
-10. **Inköp:** var köper en privatperson R290 i kylkvalitet och Danfoss mikroplatte-VVX i Sverige?
+10. **Inköp:** var köper en privatperson R290 i kylkvalitet och Danfoss Micro Plate-värmeväxlare i Sverige?
 
 Elscheman, beräkningar och styrprogram finns i repot ovan. 3D-modellen (STEP) delar jag gärna med den som vill titta närmare. Synpunkter tar jag gärna här i tråden eller som issue på GitHub.
 
